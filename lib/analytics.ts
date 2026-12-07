@@ -10,6 +10,8 @@ type EventName =
   | "consultation_step_complete"
   | "apply_form_submit"
   | "member_profile_submit"
+  | "counseling_form_submit"
+  | "cta_counseling_click"
   | "faq_toggle";
 
 type EventPayload = Record<string, string | number | boolean | undefined>;

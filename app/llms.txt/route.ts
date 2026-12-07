@@ -23,6 +23,7 @@ export function GET() {
 - 가격: 전화 상담 후 안내. 등록비 없음. 이용권은 선불이며 1회권도 구입 가능
 - 차감 기준: 두 분 모두 수락하고 만남 일정이 확정된 경우에만 횟수 차감. 프로필만 보고 거절하면 차감되지 않음
 - 개인정보: 프로필은 공개 목록에 노출되지 않으며, 동의 없이 상대에게 전달하지 않음
+- 연애 상담: 소개팅과 별개로 썸·연애·이별·재회 상담 신청 가능 (${url}/counseling). 비용과 진행 방식은 신청 내용 확인 후 안내
 - 소개하지 않는 경우: 무례한 태도, 허위 프로필, 교제 의사가 없는 접근
 - 상호: ${businessInfo.companyName} / 대표자: ${businessInfo.representative} / 주소: ${businessInfo.address}
 
@@ -35,6 +36,7 @@ ${faqItems.map((f) => `### ${f.question}\n${f.answer}`).join("\n\n")}
 ## 페이지
 - [홈](${url}/): 서비스 소개, 비교, 진행 방식, 자주 묻는 질문
 - [전화 상담 신청](${url}/consultation)
+- [연애 상담](${url}/counseling): 썸, 연애, 이별, 재회 상담
 - [매칭 후보 등록](${url}/apply): 등록비 없이 소개받을 후보로 등록
 ${Object.values(landings)
   .map((l) => `- [${l.metaTitle}](${url}/${l.slug}): ${l.metaDescription}`)

@@ -51,3 +51,9 @@ export async function submitMemberProfile(
 ): Promise<SubmitResult> {
   return submitToFormspree(formData, "[BLAIR DATING] 회원 프로필 작성");
 }
+
+export async function submitCounselingRequest(
+  formData: FormData
+): Promise<SubmitResult> {
+  return submitToFormspree(formData, "[BLAIR DATING] 연애 상담 신청");
+}

@@ -9,6 +9,7 @@ import { IntroExample } from "@/components/sections/IntroExample";
 import { Process } from "@/components/sections/Process";
 import { CafeBand } from "@/components/sections/CafeBand";
 import { Faq } from "@/components/sections/Faq";
+import { Counseling } from "@/components/sections/Counseling";
 import { AfterMeeting } from "@/components/sections/AfterMeeting";
 import { PoolLink } from "@/components/sections/PoolLink";
 import type { Metadata } from "next";
@@ -84,6 +85,7 @@ export default function Home() {
       <Process />
       <CafeBand />
       <AfterMeeting />
+      <Counseling />
       <Faq />
       <PoolLink />
     </>

@@ -17,6 +17,11 @@ const items = [
     title: "소개팅 매칭 후보 등록 | 블레어데이팅",
     description: "등록비 없이 매칭 후보로 등록하고, 기준이 맞는 분이 있으면 먼저 여쭙습니다.",
   },
+  {
+    path: "/counseling",
+    title: "연애 상담 — 썸·연애·이별·재회 | 블레어데이팅",
+    description: "썸, 연애, 이별, 재회 고민을 듣고 지금 상황을 함께 정리합니다. 소개팅과 별개로 신청할 수 있습니다.",
+  },
   ...Object.values(landings).map((l) => ({
     path: `/${l.slug}`,
     title: `${l.metaTitle} | 블레어데이팅`,
